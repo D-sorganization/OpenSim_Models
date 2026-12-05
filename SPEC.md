@@ -163,6 +163,7 @@ Rows are keyed by pull request, not by a serial spec version: `| YYYY-MM-DD | #<
 
 | Date       | PR    | Changes                                                                                                                                                                                                                                                                                                                                                                 |
 | ---------- | ----- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 2026-12-05 | #494 | Remove the retired vendored GAAI tree and guard against its return. |
 | 2026-11-17 | #493 | CI: Quality Gate and Model-Pack smoke jobs set up Python 3.12 before installing the dev extra |
 | 2026-10-18 | #478 | create_moco_study builds a real opensim.MocoStudy (keyframe state tracking + effort, CasADi) for every exercise; FreeJoint root rewritten as an equivalent CustomJoint; reduced fixed-pelvis squat solves headless in about 100 s |
 | 2026-10-17 | #476 | Contact policy from the parity standard, foot seating at the contact-law equilibrium, builder registry and contact-aware gait inverse dynamics (OSL-10) |

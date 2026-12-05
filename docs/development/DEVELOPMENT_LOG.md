@@ -267,6 +267,19 @@ reachable from any live state and `abandoned` from `parked`.
 
 ## Shipped (Last 90 Days)
 
+### DL-#494 · Remove the Retired Vendored GAAI Tree and Guard Against Its Return.
+
+- **State:** shipped
+- **Owner:** unassigned
+- **Issue:** #494
+- **Branch:** merged via #494
+- **PR:** #494
+- **Paths:** see #494
+- **Started:** 2026-12-05
+- **Last verified:** 2026-12-05 (`3d06fbcf`; collated from changes/494-remove-vendored-gaai.md)
+- **Summary:** Remove the retired vendored GAAI tree and guard against its return.
+- **Next step:** Shipped in PR #494.
+
 ### DL-#492 · CI: Quality Gate and Model-Pack Smoke Jobs Set up Python 3.12 Before Installing the Dev Extra
 
 - **State:** shipped
